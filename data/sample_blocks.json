@@ -1,0 +1,273 @@
+{
+  "metadata": {
+    "num_blocks": 20,
+    "num_ore_blocks": 20,
+    "num_waste_blocks": 0,
+    "total_npv_potential": 1230.48,
+    "avg_grade": 1.942
+  },
+  "blocks": [
+    {
+      "id": 0,
+      "name": "Block_000",
+      "grade": 1.983,
+      "tonnage": 792.0,
+      "npv": 50.9,
+      "row": 0,
+      "col": 0,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 1,
+      "name": "Block_001",
+      "grade": 2.25,
+      "tonnage": 1188.1,
+      "npv": 89.86,
+      "row": 0,
+      "col": 1,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 2,
+      "name": "Block_002",
+      "grade": 0.629,
+      "tonnage": 739.6,
+      "npv": 4.99,
+      "row": 0,
+      "col": 2,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 3,
+      "name": "Block_003",
+      "grade": 1.877,
+      "tonnage": 936.8,
+      "npv": 55.98,
+      "row": 0,
+      "col": 3,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 4,
+      "name": "Block_004",
+      "grade": 1.79,
+      "tonnage": 829.4,
+      "npv": 46.51,
+      "row": 0,
+      "col": 4,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 5,
+      "name": "Block_005",
+      "grade": 2.328,
+      "tonnage": 1155.6,
+      "npv": 91.2,
+      "row": 1,
+      "col": 0,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 6,
+      "name": "Block_006",
+      "grade": 1.84,
+      "tonnage": 1225.4,
+      "npv": 71.3,
+      "row": 1,
+      "col": 1,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 7,
+      "name": "Block_007",
+      "grade": 2.081,
+      "tonnage": 828.1,
+      "npv": 56.66,
+      "row": 1,
+      "col": 2,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 8,
+      "name": "Block_008",
+      "grade": 2.021,
+      "tonnage": 808.2,
+      "npv": 53.26,
+      "row": 1,
+      "col": 3,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 9,
+      "name": "Block_009",
+      "grade": 2.327,
+      "tonnage": 990.0,
+      "npv": 78.11,
+      "row": 1,
+      "col": 4,
+      "bench": 0,
+      "is_waste": false
+    },
+    {
+      "id": 10,
+      "name": "Block_010",
+      "grade": 1.689,
+      "tonnage": 863.8,
+      "npv": 44.73,
+      "row": 2,
+      "col": 0,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 11,
+      "name": "Block_011",
+      "grade": 2.534,
+      "tonnage": 969.1,
+      "npv": 84.97,
+      "row": 2,
+      "col": 1,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 12,
+      "name": "Block_012",
+      "grade": 1.543,
+      "tonnage": 929.6,
+      "npv": 42.37,
+      "row": 2,
+      "col": 2,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 13,
+      "name": "Block_013",
+      "grade": 2.119,
+      "tonnage": 1073.1,
+      "npv": 75.2,
+      "row": 2,
+      "col": 3,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 14,
+      "name": "Block_014",
+      "grade": 2.048,
+      "tonnage": 1086.2,
+      "npv": 72.8,
+      "row": 2,
+      "col": 4,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 15,
+      "name": "Block_015",
+      "grade": 3.085,
+      "tonnage": 918.7,
+      "npv": 102.08,
+      "row": 3,
+      "col": 0,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 16,
+      "name": "Block_016",
+      "grade": 1.493,
+      "tonnage": 837.2,
+      "npv": 36.37,
+      "row": 3,
+      "col": 1,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 17,
+      "name": "Block_017",
+      "grade": 2.17,
+      "tonnage": 1225.8,
+      "npv": 88.51,
+      "row": 3,
+      "col": 2,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 18,
+      "name": "Block_018",
+      "grade": 1.732,
+      "tonnage": 832.0,
+      "npv": 44.59,
+      "row": 3,
+      "col": 3,
+      "bench": 1,
+      "is_waste": false
+    },
+    {
+      "id": 19,
+      "name": "Block_019",
+      "grade": 1.305,
+      "tonnage": 1130.1,
+      "npv": 40.09,
+      "row": 3,
+      "col": 4,
+      "bench": 1,
+      "is_waste": false
+    }
+  ],
+  "precedences": [
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      14,
+      19
+    ]
+  ]
+}

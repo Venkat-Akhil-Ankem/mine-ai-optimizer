@@ -1,0 +1,9 @@
+{
+  "name": "Small Open-Pit Demo",
+  "description": "A 20-block, 3-period open-pit mine scheduling scenario for demonstration.",
+  "num_blocks": 20,
+  "num_periods": 3,
+  "capacity_per_period": 8,
+  "min_grade_target": 1.5,
+  "discount_rate": 0.1
+}
